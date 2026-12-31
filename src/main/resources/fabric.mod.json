@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "id": "infoboard",
+  "version": "${version}",
+  "name": "Info Board",
+  "description": "A movable HUD board with username, ping, playtime, server IP and player count.",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.example.infoboard.InfoBoardClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
